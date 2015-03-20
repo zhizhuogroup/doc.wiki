@@ -1,3 +1,2 @@
 * [微信接口](https://github.com/zhizhuogroup/doc/wiki/%E5%BE%AE%E4%BF%A1%E6%8E%A5%E5%8F%A3)  
-    [根据关系获取商品](https://github.com/zhizhuogroup/doc/wiki/%E6%A0%B9%E6%8D%AE%E5%85%B3%E7%B3%BB%E8%8E%B7%E5%8F%96%E5%95%86%E5%93%81)  
-    [根据性格获取商品](https://github.com/zhizhuogroup/doc/wiki/%E6%A0%B9%E6%8D%AE%E6%80%A7%E6%A0%BC%E8%8E%B7%E5%8F%96%E5%95%86%E5%93%81)
+    [根据答案获取商品](https://github.com/zhizhuogroup/doc/wiki/%E6%A0%B9%E6%8D%AE%E5%85%B3%E7%B3%BB%E8%8E%B7%E5%8F%96%E5%95%86%E5%93%81)  
